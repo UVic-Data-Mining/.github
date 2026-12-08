@@ -1,5 +1,7 @@
 # Understanding URL Characteristics Behind AI-Generated Phishing Evasion
 
+![슬라이드1](https://github.com/user-attachments/assets/575adc57-a13b-4a76-aa6b-78a3b9616c4f)
+
 ## Overview
 
 Generative AI introduces new challenges for phishing detection systems by
